@@ -7,7 +7,7 @@
 > *"1,024 out of 1,024 ALU test vectors PASSED + clean Yosys netlist on the first run:"* 😎🔥
 
 <p align="center">
-  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="320" alt="Celebration meme" />
+  <img src="https://api.memegen.link/images/buzz/1024_ALU_combinations/All_passed_on_AutoPilot.png" width="320" alt="Celebration meme" />
 </p>
 
 ---
