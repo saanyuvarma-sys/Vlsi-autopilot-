@@ -1,8 +1,8 @@
-# ⚙️ VLSI AutoPilot — 4-bit ALU Automation Flow ✨🌿
+# ⚙️ VLSI AutoPilot — 4-bit ALU Automation Flow ✨🌸
 
-![Verilog](https://img.shields.io/badge/Verilog-0284C7?style=for-the-badge&logo=systemverilog&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0EA5E9?style=for-the-badge&logo=python&logoColor=white)
-![Yosys](https://img.shields.io/badge/Yosys-2563EB?style=for-the-badge)
+![Verilog](https://img.shields.io/badge/Verilog-F472B6?style=for-the-badge&logo=systemverilog&logoColor=white)
+![Python](https://img.shields.io/badge/Python-C084FC?style=for-the-badge&logo=python&logoColor=white)
+![Yosys](https://img.shields.io/badge/Yosys-FB7185?style=for-the-badge)
 
 > *"1,024 out of 1,024 ALU combinations PASSED & netlist synthesized cleanly—pure serotonin!"* ✨⚡✨
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🌿 About This Project
+## 🌸 About This Project
 
 **VLSI AutoPilot (4-bit ALU Flow)** is a complete EDA automation pipeline using **Icarus Verilog (`iverilog` / `vvp`)**, **Yosys**, and **Python**. It verifies all **1,024 input/operation combinations** of a 4-bit ALU, synthesizes the design into `alu4_netlist.v`, and saves logs, JSON metrics, and a project report.
 
