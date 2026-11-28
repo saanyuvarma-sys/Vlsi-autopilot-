@@ -1,8 +1,8 @@
-# ⚙️ VLSI AutoPilot — 4-bit ALU Automation Flow
+# ⚙️ VLSI AutoPilot — 4-bit ALU Automation Flow 🛸
 
-![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=for-the-badge)
 
 An end-to-end EDA automation flow for a 4-bit ALU using **Icarus Verilog**, **Yosys**, and **Python**, covering exhaustive functional verification (1,024 input/operation combinations) and RTL synthesis.
 
@@ -26,6 +26,8 @@ The flow compiles the 4-bit ALU testbench (`alu4_tb.v`), runs exhaustive simulat
 bash run_flow.sh
 ```
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/bAQH7WXKqtIBrPs7sR/giphy.gif" width="220" alt="Vlsi-autopilot- preview" />
+  <img src="https://media.giphy.com/media/bAQH7WXKqtIBrPs7sR/giphy.gif" width="240" alt="Vlsi-autopilot- preview" />
 </p>
