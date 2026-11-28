@@ -1,32 +1,26 @@
-# ⚙️ VLSI AutoPilot — 4-bit ALU Automation Flow ✨🌸
+# VLSI AutoPilot — 4-bit ALU Automation Flow
 
-![Verilog](https://img.shields.io/badge/Verilog-F472B6?style=for-the-badge&logo=systemverilog&logoColor=white)
-![Python](https://img.shields.io/badge/Python-C084FC?style=for-the-badge&logo=python&logoColor=white)
-![Yosys](https://img.shields.io/badge/Yosys-FB7185?style=for-the-badge)
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=flat-square)
 
-> *"1,024 out of 1,024 ALU combinations PASSED & netlist synthesized cleanly—pure serotonin!"* ✨⚡✨
+An end-to-end EDA automation flow for a 4-bit ALU using **Icarus Verilog**, **Yosys**, and **Python**, covering exhaustive functional verification (1,024 input/operation combinations) and RTL synthesis.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/NLeNcAPSNATsvV4iS7/giphy.gif" width="260" alt="VLSI AutoPilot 4-bit ALU meme" />
-</p>
+## Overview
 
----
+The flow compiles the 4-bit ALU testbench (`alu4_tb.v`), runs exhaustive simulation via `iverilog`/`vvp`, verifies all 1,024 test combinations, synthesizes the design into a gate-level netlist (`alu4_netlist.v`) with `yosys`, and outputs structured logs, JSON metrics, and a project report.
 
-## 🌸 About This Project
+## Repository Structure
 
-**VLSI AutoPilot (4-bit ALU Flow)** is a complete EDA automation pipeline using **Icarus Verilog (`iverilog` / `vvp`)**, **Yosys**, and **Python**. It verifies all **1,024 input/operation combinations** of a 4-bit ALU, synthesizes the design into `alu4_netlist.v`, and saves logs, JSON metrics, and a project report.
-
-## 📁 Files Inside
-
-- `alu4_tb.v` — 4-bit ALU testbench (1,024 combinations)
+- `alu4_tb.v` — Exhaustive 4-bit ALU Verilog testbench
 - `alu4_netlist.v` — Synthesized gate-level Verilog netlist
-- `run_flow.sh` — End-to-end simulation & Yosys synthesis script
-- `synthesis_agent.py` — Python automation helper
-- `config.json` & `results.json` — Flow config and metrics
-- `simulation.log` & `yosys_synthesis.log` — Run logs
-- `VLSI_AutoPilot_Project_Report.pdf` — Project report
+- `run_flow.sh` — Automated simulation and Yosys synthesis script
+- `synthesis_agent.py` — Python automation and synthesis helper
+- `config.json` & `results.json` — Flow configuration and output metrics
+- `simulation.log` & `yosys_synthesis.log` — Simulation and synthesis logs
+- `VLSI_AutoPilot_Project_Report.pdf` — Project documentation
 
-## ▶️ Run the Flow
+## Usage
 
 ```bash
 bash run_flow.sh
