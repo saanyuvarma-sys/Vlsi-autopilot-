@@ -7,7 +7,7 @@
 > *"1,024 out of 1,024 ALU combinations PASSED & netlist synthesized cleanly—pure serotonin!"* 💖⚡✨
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="VLSI AutoPilot 4-bit ALU meme" />
+  <img src="https://api.memegen.link/images/buzz/1024_ALU_test_vectors/All_passed_on_VLSI_AutoPilot.png" width="260" alt="VLSI AutoPilot 4-bit ALU meme" />
 </p>
 
 ---
