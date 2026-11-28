@@ -1,4 +1,4 @@
-# VLSI AutoPilot — 4-bit ALU Automation Flow
+# ⚙️ VLSI AutoPilot — 4-bit ALU Automation Flow
 
 ![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -25,3 +25,7 @@ The flow compiles the 4-bit ALU testbench (`alu4_tb.v`), runs exhaustive simulat
 ```bash
 bash run_flow.sh
 ```
+
+<p align="center">
+  <img src="https://media.giphy.com/media/bAQH7WXKqtIBrPs7sR/giphy.gif" width="260" alt="Vlsi-autopilot- preview" />
+</p>
