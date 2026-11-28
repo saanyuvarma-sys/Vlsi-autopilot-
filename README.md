@@ -6,11 +6,11 @@
 
 An end-to-end EDA automation flow for a 4-bit ALU using **Icarus Verilog**, **Yosys**, and **Python**, covering exhaustive functional verification (1,024 input/operation combinations) and RTL synthesis.
 
-## Overview
+## 📌 Overview
 
 The flow compiles the 4-bit ALU testbench (`alu4_tb.v`), runs exhaustive simulation via `iverilog`/`vvp`, verifies all 1,024 test combinations, synthesizes the design into a gate-level netlist (`alu4_netlist.v`) with `yosys`, and outputs structured logs, JSON metrics, and a project report.
 
-## Repository Structure
+## 📁 Repository Structure
 
 - `alu4_tb.v` — Exhaustive 4-bit ALU Verilog testbench
 - `alu4_netlist.v` — Synthesized gate-level Verilog netlist
@@ -20,12 +20,12 @@ The flow compiles the 4-bit ALU testbench (`alu4_tb.v`), runs exhaustive simulat
 - `simulation.log` & `yosys_synthesis.log` — Simulation and synthesis logs
 - `VLSI_AutoPilot_Project_Report.pdf` — Project documentation
 
-## Usage
+## ▶️ Usage
 
 ```bash
 bash run_flow.sh
 ```
 
 <p align="center">
-  <img src="https://media.giphy.com/media/bAQH7WXKqtIBrPs7sR/giphy.gif" width="260" alt="Vlsi-autopilot- preview" />
+  <img src="https://media.giphy.com/media/bAQH7WXKqtIBrPs7sR/giphy.gif" width="220" alt="Vlsi-autopilot- preview" />
 </p>
