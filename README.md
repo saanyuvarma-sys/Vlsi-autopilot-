@@ -1,18 +1,25 @@
-# VLSI AutoPilot
-A starter multi-agent EDA automation framework for a four-bit ALU.
+# ⚙️ VLSI AutoPilot — 4-bit ALU Automation Flow
 
-## Run
+**Automated RTL simulation and Yosys synthesis flow for a 4-bit ALU using Verilog, Icarus Verilog, Yosys, and Python.**
+
+---
+
+## 🚀 Overview
+
+This repository implements an end-to-end EDA automation flow for a 4-bit ALU, running exhaustive simulation (1,024 input/operation combinations) with `iverilog`/`vvp`, synthesizing with `yosys`, and generating structured logs, JSON results, and a project report.
+
+## 📁 Repository Contents
+
+- `alu4_tb.v` — 4-bit ALU Verilog testbench
+- `alu4_netlist.v` — Synthesized gate-level Verilog netlist
+- `run_flow.sh` — Automated simulation and Yosys synthesis script
+- `synthesis_agent.py` — Python automation/synthesis helper
+- `config.json` & `results.json` — Flow configuration and output metrics
+- `simulation.log` & `yosys_synthesis.log` — Execution logs
+- `VLSI_AutoPilot_Project_Report.pdf` — Project documentation
+
+## ▶️ Run the Flow
+
 ```bash
-bash scripts/run_flow.sh
-python main.py
-python generate_report.py
+bash run_flow.sh
 ```
-
-## Implemented
-- Exhaustive testbench over 1024 ALU input/operation combinations
-- Icarus Verilog simulation and Yosys synthesis
-- Python agent orchestration and JSON experiment record
-- PDF report generation from recorded results
-
-## Limitations
-Timing, power, and foundry-specific physical area are not measured by the starter flow. They require compatible tools, libraries, constraints, and configuration.
